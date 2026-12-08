@@ -16,8 +16,8 @@ jobs:
       - name: Build unsigned .app
         run: |
           xcodebuild \
-            -project AVETemporalPoC.xcodeproj \
-            -scheme AVETemporalPoC \
+            -project LiveSimBooter.xcodeproj \
+            -scheme LiveSimBooter \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build \
